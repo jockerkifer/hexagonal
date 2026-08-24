@@ -1,0 +1,4 @@
+package com.kifer.hexagonal.adapters.out;
+
+public class UpdateCustomerAdapter {
+}
